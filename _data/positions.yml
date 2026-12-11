@@ -5,6 +5,13 @@
   positions:
 
     - title: "Computational social science for studying and combating everyday misogyny in visual online cultures"
+      status: "open"
+      description: "We have an open postdoctoral position on population-scale social networks from population registers focused on the study of segregation in Sweden from a network perspective. While we are looking for a computational profile, this is part of an interdisciplinary project between the Department of Sociology Uppsala University (Miia Bask, Ilkka Mäkinen), the Department of Economics, Uppsala University (Mikael Bask), and the InfoLab."
+      requirements: "See the call"
+      contact: "Matteo Magnani"
+      url: "https://uu.varbi.com/what:job/jobID:995100/"
+
+    - title: "Computational social science for studying and combating everyday misogyny in visual online cultures"
       status: "closed"
       description: "The position is part of EU HORIZON project FEMVision – Fighting Everyday Misogyny in Visual Online Cultures, which addresses online misogyny through its visual dimension, focusing on mainstream digital environments frequented by young Europeans (18–30). The project addresses the urgency of countering misogyny as a “gateway” to radicalisation, polarisation, and hate speech, while reinforcing democratic resilience and promoting inclusive digital spaces for women, girls, and gender-diverse individuals. In doing so, FEMVision bridges technological innovation and critical reflection, turning AI into a resource that empowers educators, youth workers, policymakers, and civil society to prevent a pervasive form of digital hate. The consortium brings together leading universities and organisations from Italy, Denmark, Estonia, Sweden, Germany, Slovenia, and the Netherlands, ensuring a strong interdisciplinary and cross-cultural approach."
       requirements: "See the call"
@@ -41,7 +48,7 @@
       url: "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=940776"
 
 - level: "Master's theses"
-  status: "open"
+  status: "closed"
   positions:
     - title: "Multiple positions will soon be opened"
       status: "closed"
@@ -56,13 +63,13 @@
       contact: "Theodora Moldovan"
 
     - title: "Anatomy of TikTok Videos"
-      status: "open"
+      status: "closed"
       description: "Short-videos and recommender algorithms have become the dominant format within social media. While many studies started by mainly focusing on one or two of the modalities of the videos for their analysis, first studies have started to develop tools and frameworks to comprehend the multimodal aspects and how they shape the content, e.g. such as through framing. However, the temporal aspect of the videos is still understudied, despite it being of high relevance, as many users will only encounter the first (few) second(s) of the video, before scrolling to the next. This project aims to develop a pipeline to study the different modalities (audio, visuals, text) of a TikTok video across the temporal axis and apply it to a large-scale datasets. Of particular interest is the analysis of the mechanisms through which certain modalities might attract users’ attention or elicit an emotional response from them.<br/><br/>References:<br/>[1] Zha, M., & Chang, H.-C. H. (2026). Interpreting multimodal communication at scale in short-form video: Visual, audio, and textual mental health discourse on TikTok. doi:10.48550/arXiv.2601.15278<br/>[2] Hu, H. L., & Fu, K.-W. (2026). Seeing, reading, hearing, interpreting: Computational multimodal framing analysis in short-form news videos. Computational Communication Research, 8(4), 1–35. doi:10.5117/ccr2026.4.4.hu"
       requirements: "Data Mining & Social Data Mining, Advanced Probabilistic Machine Learning (meriting), Introduction to Image Analysis (meriting)"
       contact: "Inga Wohlert"
 
     - title: "Measuring Visual Political Polarization"
-      status: "open"
+      status: "closed"
       description: "Visual content is central to contemporary online political communication, yet computational social science lacks well-developed measures of polarization in large-scale visual data. Recent work has emphasized the importance of treating images directly as political data and developed methods for identifying latent visual structure and frames at scale [1,2]. Building on broader approaches that conceptualize polarization as combining substantive distance with relational structure [3], this project aims to develop and validate computational measures of polarization in multimodal political communication.<br/><br/>The project distinguishes three related layers:<br/><br/><b>Visual repertoire polarization:</b> How strongly do political groups occupy different regions of visual space? A key conceptual and methodological question is <i>resolution</i>: groups may share broad visual themes while diverging sharply in the specific scenes, actors, symbols, or motifs they select.<br/><br/><b>Interpretive polarization:</b> Conditional on using the same or visually similar material, how differently do groups contextualize it through endorsement, criticism, irony, mockery, or reframing?<br/><br/><b>Relational polarization:</b> How are visual repertoires and interpretations embedded in interaction networks, and when does shared content bridge groups versus become an object of antagonistic recontextualization?<br/><br/>Methodologically, the project will develop and validate computational measures combining visual representations, multiscale clustering or graph structure, contextual information, and network data. The broader goal is to measure how visual difference, interpretive difference, and relational separation jointly structure political polarization.<br/><br/>References:<br/>[1] Williams, N. W., Casas, A., & Wilkerson, J. D. (2020). <i>Images as Data for Social Science Research: An Introduction to Convolutional Neural Nets for Image Classification</i>. Cambridge University Press.<br/>[2] Torres, M. (2024). A framework for the unsupervised and semi-supervised analysis of visual frames. <i>Political Analysis</i>.<br/>[3] Hohmann, M., Devriendt, K., & Coscia, M. (2023). Quantifying ideological polarization on a network using generalized Euclidean distance. <i>Science Advances</i>, 9(9)."
       requirements: "Mining of Social Data, Advanced Probabilistic Machine Learning (meriting), Introduction to Image Analysis (meriting), Advanced Deep Learning for Image Processing (meriting)"
       contact: "Matias Piqueras"
