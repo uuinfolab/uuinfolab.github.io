@@ -3,23 +3,30 @@
 - name: "Data Mining I"
   level: "Master"
   frequency: "Once a year"
-  url: "https://www.uu.se/en/admissions/master/selma/kursplan/?kKod=1DL360"
+  url: "https://www.uu.se/en/study/course?query=1DL360"
   description: "An introduction to data mining, its terminology and different approaches to extract knowledge from data."
   
 - name: "Mining of social data"
   level: "Master"
   frequency: "Once a year"
-  url: "https://www.uu.se/en/admissions/master/selma/kursplan/?kKod=1DL465"
+  url: "https://www.uu.se/en/study/course?query=1DL465"
   description: "A course on how to discover patterns in social data. The course covers social network analysis and content (text, image) mining."
   
 - name: "Network Science"
   level: "PhD"
   frequency: "Every second year"
-  url: "https://uuinfolab.github.io/courses/cybersec_phd_2027"
+  url: "https://uuinfolab.github.io/courses/networkscience_phd2026"
   description: "An introduction to the field of Network Science targeted to PhD students in all disciplinary domains. After introducing the basic terminology and concepts, (guest) lectures on specific topics and a review of selected literature allow the students to go more in depth in their own domain."
+  
+- name: "Introduction to Social Cybersecurity"
+  level: "PhD"
+  frequency: "Every few years"
+  url: "https://uuinfolab.github.io/courses/cybersec_phd_2027"
+  description: "An introduction to the field of Social Cybersecurity targeted to PhD students in all disciplinary domains."
   
 - name: "Reviewing scientific papers"
   level: "PhD"
   frequency: "Every few years"
   url: "https://uuinfolab.github.io/courses/reviewing_phd_27"
   description: "This course is about the theory and practice of reviewing scientific papers."
+
