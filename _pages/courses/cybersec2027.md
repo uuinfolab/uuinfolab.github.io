@@ -14,7 +14,7 @@ toc: true
 
 **Teachers:** Matteo Magnani, Lisa Kaati, Davide Vega D'Aurelio
 
-**Registration open:** The course is free and open to everyone upon registration, the number of available places is limited; PhD students will be given priority. If interested, please use this <a href="https://doit.medfarm.uu.se/bin/kurt3/kurt/8917162" target="_blank">registration form</a>. Please *register latest January 10, 2027*.
+**Registration open:** The course is free and open to everyone upon registration, the number of available places is limited; PhD students will be given priority. If interested, please use this <a href="https://doit.medfarm.uu.se/bin/kurt3/kurt/8917164" target="_blank">registration form</a>. Please *register latest January 10, 2027*.
 {: .notice--warning}
 
 ## Description of the course
