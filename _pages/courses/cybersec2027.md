@@ -45,3 +45,7 @@ Students must actively participate in all the course activities. The course corr
 ## Expected level and prerequisites
 
 The course is primarily targeted to PhD students interested in gaining an overview of research on social cybersecurity, but also experienced researchers with a consolidated research background in different areas. Being an interdisciplinary course intended for a broad audience, the topics will be presented in a self-contained way. However, the presentation will be at an advanced level (in terms of speed of presentation and content density).
+
+## Acknowledgments
+
+The course is partly funded by <a href="https://sites.google.com/view/sese-nu/">SeSE (Swedish e-Science Education)</a>, and is also given as part of the Cybersecurity research programme at Uppsala University.
